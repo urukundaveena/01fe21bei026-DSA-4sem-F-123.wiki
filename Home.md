@@ -8,4 +8,5 @@ ARRAYS:
 
 [inverse.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11593433/inverse.txt)
 
+[trans.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11600384/trans.txt)
 
