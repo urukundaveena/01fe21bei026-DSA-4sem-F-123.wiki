@@ -15,3 +15,9 @@ LINKED LIST:
 [stacklink.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11600985/stacklink.txt)
 
 [queuelin.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11600987/queuelin.txt)
+
+doubly linked list:
+
+[music.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653817/music.txt)
+
+[slideshow.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653818/slideshow.txt)
