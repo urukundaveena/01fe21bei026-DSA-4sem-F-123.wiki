@@ -21,3 +21,21 @@ doubly linked list:
 [music.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653817/music.txt)
 
 [slideshow.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653818/slideshow.txt)
+
+singly linked list:
+
+[musicsll.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653875/musicsll.txt)
+
+circular linked list:
+
+[musiccll.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653881/musiccll.txt)
+
+stack:
+
+[garagestack.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653885/garagestack.txt)
+
+queue:
+
+[doctappoi.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653888/doctappoi.txt)
+
+
