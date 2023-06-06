@@ -36,6 +36,9 @@ stack:
 
 [garagestack.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653885/garagestack.txt)
 
+[stacundo.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11659748/stacundo.txt)
+
+
 queue:
 
 [doctappoi.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653888/doctappoi.txt)
