@@ -45,5 +45,10 @@ queue:
 
 [pririority.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11654002/pririority.txt)
 
+trees:
+
+[binaseatre.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11659759/binaseatre.txt)
+
+
 
 
