@@ -62,8 +62,7 @@ dijkstras:
 
 hashing:
 
-[hashing.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123
-/files/12066574/hashing.txt)
+[hashing.txt]
 
 knapsack:
 
