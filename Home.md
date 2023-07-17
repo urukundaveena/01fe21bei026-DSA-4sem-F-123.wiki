@@ -30,6 +30,8 @@ singly linked list:
 
 circular linked list:
 
+
+
 [musiccll.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653881/musiccll.txt)
 
 stack:
@@ -48,6 +50,10 @@ queue:
 trees:
 
 [binaseatre.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11659759/binaseatre.txt)
+
+[avl tree....txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066336/avl.tree.txt)
+
+graphs:
 
 
 
