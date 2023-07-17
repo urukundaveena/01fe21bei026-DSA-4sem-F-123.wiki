@@ -50,6 +50,9 @@ trees:
 
 [avl tree....txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066336/avl.tree.txt)
 
+[levelcount.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12067154/levelcount.txt)
+
+
 graphs:
 
 [dfs.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066375/dfs.txt)
@@ -62,7 +65,8 @@ dijkstras:
 
 hashing:
 
-[hashing.txt]
+[hash.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12067123/hash.txt)
+
 
 knapsack:
 
