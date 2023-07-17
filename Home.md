@@ -56,12 +56,21 @@ graphs:
 
 [bfs.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066376/bfs.txt)
 
+dijkstras:
+
+[shortest distance.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066601/shortest.distance.txt)
+
 hashing:
 
+[hashing.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123
+/files/12066574/hashing.txt)
 
 knapsack:
 
 [knapsackgreekforgeeks.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066467/knapsackgreekforgeeks.txt)
+
+
+
 
 
 
