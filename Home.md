@@ -53,7 +53,14 @@ trees:
 
 [avl tree....txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066336/avl.tree.txt)
 
+
+
 graphs:
+
+[dfs.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066375/dfs.txt)
+
+[bfs.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066376/bfs.txt)
+
 
 
 
