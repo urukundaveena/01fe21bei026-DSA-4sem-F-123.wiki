@@ -30,8 +30,6 @@ singly linked list:
 
 circular linked list:
 
-
-
 [musiccll.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653881/musiccll.txt)
 
 stack:
@@ -39,7 +37,6 @@ stack:
 [garagestack.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11653885/garagestack.txt)
 
 [stacundo.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/11659748/stacundo.txt)
-
 
 queue:
 
@@ -53,14 +50,18 @@ trees:
 
 [avl tree....txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066336/avl.tree.txt)
 
-
-
 graphs:
 
 [dfs.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066375/dfs.txt)
 
 [bfs.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066376/bfs.txt)
 
+hashing:
+
+
+knapsack:
+
+[knapsackgreekforgeeks.txt](https://github.com/urukundaveena/01fe21bei026-DSA-4sem-F-123/files/12066467/knapsackgreekforgeeks.txt)
 
 
 
